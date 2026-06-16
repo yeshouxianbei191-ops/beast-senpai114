@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="beast-senpai114 的个人主页">
+  <title>beast-senpai114</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #1a1a22;
+      --border: #2a2a35;
+      --text: #e8e8ed;
+      --muted: #8b8b9e;
+      --accent: #7c6cff;
+      --accent-hover: #9588ff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      padding: 4rem 0 3rem;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 1.5rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #ff6cb0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #fff;
+      box-shadow: 0 8px 32px rgba(124, 108, 255, 0.3);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    main {
+      padding-bottom: 4rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    section h2 {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    section p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2rem;
+      justify-content: center;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.6rem 1.2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+
+    .links a:hover {
+      border-color: var(--accent);
+      background: rgba(124, 108, 255, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .links a.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .links a.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 3rem 0 2rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      section {
+        padding: 1.25rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar" aria-hidden="true">B</div>
+      <h1>beast-senpai114</h1>
+      <p class="tagline">欢迎来到我的个人主页</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>关于</h2>
+        <p>
+          这里是 beast-senpai114 的个人站点。你可以在这里展示简介、项目链接或任何你想分享的内容。
+        </p>
+      </section>
+
+      <section>
+        <h2>项目</h2>
+        <p>
+          在此添加你的项目描述、技术栈或作品展示。支持随时修改本页面内容。
+        </p>
+      </section>
+
+      <div class="links">
+        <a href="https://github.com/beast-senpai114" class="primary" target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+        <a href="mailto:your@email.com">联系我</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 beast-senpai114</p>
+    </footer>
+  </div>
+</body>
+</html>
